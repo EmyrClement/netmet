@@ -19,6 +19,8 @@ if [ ! -d "venv" ]; then
     pip install tables==3.8.0 --no-cache-dir
     pip install xgboost==1.7.5 --no-cache-dir
     pip install jupyter --no-cache-dir
+    pip install keras=3.11.3
+    pip install tensorflow==2.20.0
     #pip install conifer==1.5 --no-cache-dir
 else
     source venv/bin/activate
